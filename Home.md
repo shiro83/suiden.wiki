@@ -102,7 +102,12 @@
 <li data-start="2463" data-end="2504">
 <p data-start="2465" data-end="2504"><strong data-start="2465" data-end="2472">Web</strong>: Nuxt 3, Tailwind CSS, Chart.js</p>
 </li>
-</ul>
+<li>
+[全体構成図](https://github.com/shiro83/suiden/blob/main/System_Architecture_Diagram.png)
+<h1>全体構成図</h1>
+
+![全体構成図](https://github.com/shiro83/suiden/blob/main/System_Architecture_Diagram.png)
+
 <!--EndFragment-->
 </body>
 </html>
